@@ -1,0 +1,59 @@
+set	source	accession	label	reference
+slime	ncbi_protein	WRK04130	Eoperipatus high MW proline-rich protein	Lu et al. 2022 Adv Sci
+slime	ncbi_protein	WRK04131	Eoperipatus high MW proline-rich protein	Lu et al. 2022 Adv Sci
+slime	ncbi_protein	WRQ97959	Eoperipatus slime protein	Lu et al. 2022 Adv Sci
+slime	ncbi_protein	WRQ97960	Eoperipatus slime protein	Lu et al. 2022 Adv Sci
+slime	ncbi_protein	WRQ97961	Eoperipatus slime protein	Lu et al. 2022 Adv Sci
+slime	ncbi_protein	WRQ97962	Eoperipatus slime protein	Lu et al. 2022 Adv Sci
+slime	ncbi_protein	WRQ97963	Eoperipatus slime protein	Lu et al. 2022 Adv Sci
+slime	ncbi_protein	WZU85356	Eoperipatus PM1 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	WZU85357	Eoperipatus PM2 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	WYC14063	Epiperipatus barbadensis PH1	Hu et al. 2025 PNAS
+slime	ncbi_protein	WYC14064	Epiperipatus barbadensis PH2	Hu et al. 2025 PNAS
+slime	ncbi_protein	WZU85358	Epiperipatus barbadensis PM1-var1 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	WZU85359	Epiperipatus barbadensis PM1-var2 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	WZU85360	Epiperipatus barbadensis PM1-var3 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	WYC14061	Euperipatoides rowelli PH1	Hu et al. 2025 PNAS
+slime	ncbi_protein	WYC14062	Euperipatoides rowelli PH2 partial	Hu et al. 2025 PNAS
+slime	ncbi_protein	WZU85352	Euperipatoides rowelli PM1-var1 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	WZU85353	Euperipatoides rowelli PM1-var2 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	WZU85354	Euperipatoides rowelli PM1-var3 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	WZU85355	Euperipatoides rowelli PM2 (LRR)	Hu et al. 2025 PNAS
+slime	ncbi_protein	ADI48487	Euperipatoides rowelli high MW proline-rich partial	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48488	Euperipatoides rowelli mid MW proline-rich	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48489	Euperipatoides rowelli mid MW proline-rich	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48490	Euperipatoides rowelli low MW proline-rich	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48491	Euperipatoides rowelli lectin	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48492	Euperipatoides rowelli lectin	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48493	Euperipatoides rowelli lectin	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48494	Euperipatoides rowelli lectin	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48495	Euperipatoides rowelli antimicrobial peptide	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48496	Euperipatoides rowelli antimicrobial peptide	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48497	Euperipatoides rowelli antimicrobial peptide	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48498	Euperipatoides rowelli antimicrobial peptide	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48499	Euperipatoides rowelli antimicrobial peptide	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48500	Euperipatoides rowelli antimicrobial peptide	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48501	Euperipatoides rowelli cysteine protease	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	ADI48502	Euperipatoides rowelli serine protease	Haritos et al. 2010 Proc R Soc B
+slime	ncbi_protein	WMM48043	Euperipatoides rowelli phosphoenolpyruvate mutase	Poulhazan et al. 2023 JACS
+slime	ncbi_protein	WMM48044	Principapillatus hitoyensis phosphoenolpyruvate mutase	Poulhazan et al. 2023 JACS
+slime	ncbi_protein	WMM48045	Euperipatoides rowelli phosphoenolpyruvate decarboxylase (NCBI label)	Poulhazan et al. 2023 JACS
+slime	ncbi_protein	WMM48046	Principapillatus hitoyensis phosphoenolpyruvate decarboxylase (NCBI label)	Poulhazan et al. 2023 JACS
+slime	ncbi_protein	WMM48047	Euperipatoides rowelli 2-AEP transaminase	Poulhazan et al. 2023 JACS
+slime	ncbi_protein	WMM48048	Principapillatus hitoyensis 2-AEP transaminase	Poulhazan et al. 2023 JACS
+lltp	uniprot	Q868N5	Apis mellifera vitellogenin	Smolenaars et al. 2007
+lltp	uniprot	Q9U8M0	Periplaneta americana vitellogenin-1	Smolenaars et al. 2007
+lltp	uniprot	E1CAX9	Haemaphysalis longicornis vitellogenin-1	tick Vg
+lltp	uniprot	T1IH98	Strigamia maritima vitellogenin	myriapod Vg
+lltp	uniprot	Q9V496	Drosophila melanogaster apolipophorin (apoLp-II/I)	Smolenaars et al. 2007
+lltp	uniprot	Q9VIH3	Drosophila melanogaster MTP	Smolenaars et al. 2007
+lltp	uniprot	P55157	Homo sapiens MTP large subunit	Smolenaars et al. 2007
+lltp	uniprot	P98163	Drosophila melanogaster vitellogenin receptor yolkless	VgR (LDLR family)
+lltp	pfam	PF29934	Vitellogenin_N	Pfam
+lltp	pfam	PF01347	TPR_Vitellogenin	Pfam
+lltp	pfam	PF09172	Vit_open_b-sht	Pfam
+lltp	pfam	PF54497	Vitellogenin_M	Pfam
+lltp	pfam	PF53480	Vg_CTCK	Pfam
+lltp	pfam	PF06448	DUF1081 (apolipophorin-II/I)	Pfam
+lltp	pfam	PF19444	MTP_lip_bd	Pfam
+lltp	pfam	PF00094	VWD (not diagnostic alone)	Pfam

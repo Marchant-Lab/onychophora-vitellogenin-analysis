@@ -1,0 +1,276 @@
+species	dataset	gene	query_cov	status
+Euperipatoides_rowelli	GKOF	Hc	0.995	ok
+Euperipatoides_rowelli	GKOF	Ppd	0.987	ok
+Euperipatoides_rowelli	GKOF	AEPt	1.000	ok
+Euperipatoides_rowelli	GKOF	PH2	0.846	not reciprocal (best hit TRINITY_DN756_c0_g3)
+Euperipatoides_rowelli	GKOF	PEPm	1.000	ok
+Euperipatoides_rowelli	GKOF	PH1	0.204	coverage 0.20
+Euperipatoides_rowelli	GKOF	PM2	0.191	coverage 0.19
+Euperipatoides_rowelli	GKOG	PH1	0.996	ok
+Euperipatoides_rowelli	GKOG	Hc	0.995	ok
+Euperipatoides_rowelli	GKOG	Ppd	0.938	ok
+Euperipatoides_rowelli	GKOG	AEPt	1.000	ok
+Euperipatoides_rowelli	GKOG	PH2	0.951	not reciprocal (best hit TRINITY_DN350_c0_g1)
+Euperipatoides_rowelli	GKOG	PEPm	1.000	ok
+Euperipatoides_rowelli	GKOG	PM2	0.964	ok
+Euperipatoides_rowelli	GKOG	PM1	0.896	ok
+Euperipatoides_rowelli	GKOH	PH1	0.913	ok
+Euperipatoides_rowelli	GKOH	Ppd	0.987	ok
+Euperipatoides_rowelli	GKOH	Hc	0.956	frameshift
+Euperipatoides_rowelli	GKOH	AEPt	0.957	ok
+Euperipatoides_rowelli	GKOH	PH2	0.945	not reciprocal (best hit TRINITY_DN29_c0_g1)
+Euperipatoides_rowelli	GKOH	PEPm	1.000	ok
+Euperipatoides_rowelli	GKOH	PM1	0.896	ok
+Euperipatoides_rowelli	GKOH	PM2	0.460	frameshift
+Euperipatoides_rowelli	GKOI	Vg	1.000	ok
+Euperipatoides_rowelli	GKOI	Ppd	0.987	ok
+Euperipatoides_rowelli	GKOI	AEPt	1.000	ok
+Euperipatoides_rowelli	GKOI	PEPm	1.000	ok
+Euperipatoides_rowelli	GKOI	Hc	0.393	coverage 0.39
+Euperipatoides_rowelli	GJKN	PH1	0.974	ok
+Euperipatoides_rowelli	GJKN	Hc	0.995	ok
+Euperipatoides_rowelli	GJKN	PH2	0.935	not reciprocal (best hit TRINITY_DN29_c0_g1)
+Euperipatoides_rowelli	GJKN	PM2	0.924	ok
+Euperipatoides_rowelli	GJKN	PEPm	0.465	coverage 0.47
+Euperipatoides_rowelli	GJKO	Hc	0.995	ok
+Euperipatoides_rowelli	GJKO	PEPm	0.403	coverage 0.40
+Euperipatoides_rowelli	GJKO	AEPt	0.249	coverage 0.25
+Euperipatoides_rowelli	GJKO	PM1	0.308	coverage 0.31
+Principapillatus_hitoyensis	GKOJ	PH2	0.935	ok
+Principapillatus_hitoyensis	GKOJ	Ppd	1.000	ok
+Principapillatus_hitoyensis	GKOJ	PM1	0.979	ok
+Principapillatus_hitoyensis	GKOJ	AEPt	1.000	ok
+Principapillatus_hitoyensis	GKOJ	PEPm	1.000	ok
+Principapillatus_hitoyensis	GKOJ	PM2	0.255	coverage 0.25
+Principapillatus_hitoyensis	GKOJ	Hc	0.168	coverage 0.17
+Principapillatus_hitoyensis	GKOK	PH1	0.926	ok
+Principapillatus_hitoyensis	GKOK	Hc	1.000	ok
+Principapillatus_hitoyensis	GKOK	PM2	1.000	ok
+Principapillatus_hitoyensis	GKOK	Ppd	1.000	ok
+Principapillatus_hitoyensis	GKOK	AEPt	1.000	ok
+Principapillatus_hitoyensis	GKOK	PM1	0.990	ok
+Principapillatus_hitoyensis	GKOK	PEPm	1.000	ok
+Principapillatus_hitoyensis	GKOL	PH2	0.935	ok
+Principapillatus_hitoyensis	GKOL	Ppd	1.000	ok
+Principapillatus_hitoyensis	GKOL	PM1	0.979	ok
+Principapillatus_hitoyensis	GKOL	AEPt	1.000	ok
+Principapillatus_hitoyensis	GKOL	PEPm	1.000	ok
+Principapillatus_hitoyensis	GKOL	PM2	0.435	frameshift
+Principapillatus_hitoyensis	GKOL	Hc	0.265	coverage 0.27
+Principapillatus_hitoyensis	GKOM	Hc	1.000	ok
+Principapillatus_hitoyensis	GKOM	Vg	0.273	coverage 0.27
+Principapillatus_hitoyensis	GKOM	AEPt	1.000	ok
+Principapillatus_hitoyensis	GKOM	PEPm	1.000	ok
+Principapillatus_hitoyensis	GKOM	Ppd	0.406	coverage 0.41
+Principapillatus_hitoyensis	GKOM	PM1	0.342	coverage 0.34
+Principapillatus_hitoyensis	GKOM	PH1	0.127	coverage 0.13
+Principapillatus_hitoyensis	GKON	Hc	1.000	ok
+Principapillatus_hitoyensis	GKON	Ppd	1.000	ok
+Principapillatus_hitoyensis	GKON	AEPt	1.000	ok
+Principapillatus_hitoyensis	GKON	PEPm	1.000	ok
+Principapillatus_hitoyensis	GKON	Vg	0.159	coverage 0.16
+Principapillatus_hitoyensis	GKOO	Vg	1.000	ok
+Principapillatus_hitoyensis	GKOO	PH2	0.960	ok
+Principapillatus_hitoyensis	GKOO	Hc	1.000	ok
+Principapillatus_hitoyensis	GKOO	PM2	1.000	ok
+Principapillatus_hitoyensis	GKOO	Ppd	1.000	ok
+Principapillatus_hitoyensis	GKOO	AEPt	1.000	ok
+Principapillatus_hitoyensis	GKOO	PM1	0.890	ok
+Principapillatus_hitoyensis	GKOO	PH1	0.869	not reciprocal (best hit TRINITY_DN350_c0_g1)
+Principapillatus_hitoyensis	GKOO	PEPm	0.862	ok
+Principapillatus_hitoyensis	GKOP	PH2	0.935	ok
+Principapillatus_hitoyensis	GKOP	Hc	1.000	ok
+Principapillatus_hitoyensis	GKOP	Vg	0.385	frameshift
+Principapillatus_hitoyensis	GKOP	PM1	0.979	ok
+Principapillatus_hitoyensis	GKOP	AEPt	1.000	ok
+Principapillatus_hitoyensis	GKOP	Ppd	0.759	ok
+Principapillatus_hitoyensis	GKOP	PEPm	1.000	ok
+Principapillatus_hitoyensis	GKOP	PH1	0.272	coverage 0.27
+Principapillatus_hitoyensis	GKOP	PM2	0.435	frameshift
+Eoperipatus_sp_LH-2012	GJGP	Hc	0.817	ok
+Eoperipatus_sp_LH-2012	GJGP	PEPm	0.676	ok
+Eoperipatus_sp_LH-2012	GJGP	Ppd	0.259	internal stop
+Eoperipatus_sp_LH-2012	GJGP	AEPt	0.385	coverage 0.39
+Eoperipatus_sp_LH-2012	GJGP	PM1	0.537	not reciprocal (best hit TRINITY_DN6790_c0_g1)
+Ooperipatus_hispidus	GJGO	Hc	0.995	ok
+Ooperipatus_hispidus	GJGO	PEPm	0.352	coverage 0.35
+Ooperipatus_hispidus	GJGO	AEPt	0.230	coverage 0.23
+Phallocephale_tallagandensis	GJGN	Hc	0.624	ok
+Phallocephale_tallagandensis	GJGN	Ppd	0.379	coverage 0.38
+Phallocephale_tallagandensis	GJGN	PM1	0.301	coverage 0.30
+Peripatoides_novaezealandiae	GESH	PH1	0.578	ok
+Peripatoides_novaezealandiae	GESH	Vg	0.288	coverage 0.29
+Peripatoides_novaezealandiae	GESH	PEPm	1.000	ok
+Peripatoides_novaezealandiae	GESH	PM2	1.000	ok
+Peripatoides_novaezealandiae	GESH	Ppd	0.373	coverage 0.37
+Peripatoides_novaezealandiae	GESH	PH2	0.188	coverage 0.19
+Peripatoides_novaezealandiae	GESH	AEPt	0.383	coverage 0.38
+Peripatoides_novaezealandiae	GESH	Hc	0.334	coverage 0.33
+Eoperipatus_totoro	SRR14561348	Vg	1.000	ok
+Eoperipatus_totoro	SRR14561348	PH1	0.998	ok
+Eoperipatus_totoro	SRR14561348	PH2	0.951	ok
+Eoperipatus_totoro	SRR14561348	Hc	0.989	ok
+Eoperipatus_totoro	SRR14561348	Ppd	1.000	ok
+Eoperipatus_totoro	SRR14561348	AEPt	1.000	ok
+Eoperipatus_totoro	SRR14561348	PM2	1.000	ok
+Eoperipatus_totoro	SRR14561348	PEPm	1.000	ok
+Eoperipatus_sp_LH-2012	SRR14868528	Hc	0.989	ok
+Eoperipatus_sp_LH-2012	SRR14868528	PEPm	0.676	ok
+Eoperipatus_sp_LH-2012	SRR14868528	Ppd	0.319	coverage 0.32
+Eoperipatus_sp_LH-2012	SRR14868528	AEPt	0.385	coverage 0.39
+Eoperipatus_sp_LH-2012	SRR14868528	PM1	0.312	coverage 0.31
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	PH2	0.967	ok
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	PH1	1.000	ok
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	Hc	1.000	ok
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	PM2	1.000	ok
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	PM1	0.976	ok
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	Ppd	0.891	ok
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	PEPm	0.855	ok
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	AEPt	0.366	coverage 0.37
+Oroperipatus_eisenii	SRR13614446	Vg	1.000	frameshift
+Oroperipatus_eisenii	SRR13614446	Hc	0.452	coverage 0.45
+Oroperipatus_eisenii	SRR13614446	Ppd	0.533	ok
+Oroperipatus_eisenii	SRR13614446	AEPt	0.476	coverage 0.48
+Oroperipatus_eisenii	SRR13614446	PM2	0.196	coverage 0.20
+Oroperipatus_eisenii	SRR13614446	PM1	0.449	coverage 0.45
+Peripatus_solorzanoi	SRR13614434	PH2	1.000	frameshift
+Peripatus_solorzanoi	SRR13614434	PH1	1.000	ok
+Peripatus_solorzanoi	SRR13614434	Hc	0.981	ok
+Peripatus_solorzanoi	SRR13614434	PM2	1.000	ok
+Peripatus_solorzanoi	SRR13614434	Ppd	1.000	ok
+Peripatus_solorzanoi	SRR13614434	PM1	0.979	ok
+Peripatus_solorzanoi	SRR13614434	AEPt	0.533	ok
+Peripatus_solorzanoi	SRR13614434	Vg	0.104	coverage 0.10
+Peripatus_solorzanoi	SRR13614434	PEPm	0.346	coverage 0.35
+Ooperipatellus_sp_RF-2019	SRR8627697	PH1	0.956	ok
+Ooperipatellus_sp_RF-2019	SRR8627697	PH2	0.828	ok
+Ooperipatellus_sp_RF-2019	SRR8627697	Ppd	0.987	ok
+Ooperipatellus_sp_RF-2019	SRR8627697	Hc	0.995	ok
+Ooperipatellus_sp_RF-2019	SRR8627697	PEPm	0.909	ok
+Ooperipatellus_sp_RF-2019	SRR8627697	PM2	1.000	ok
+Ooperipatellus_sp_RF-2019	SRR8627697	AEPt	0.428	coverage 0.43
+Ooperipatus_hispidus	SRR14868530	Hc	0.995	ok
+Ooperipatus_hispidus	SRR14868530	PEPm	0.384	coverage 0.38
+Ooperipatus_hispidus	SRR14868530	AEPt	0.230	coverage 0.23
+Ooperipatus_hispidus	SRR14868530	PM1	0.161	coverage 0.16
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	Hc	0.995	ok
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	PM2	0.864	frameshift
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	PEPm	0.645	ok
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	AEPt	0.266	coverage 0.27
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	Ppd	0.167	coverage 0.17
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	PM1	0.301	coverage 0.30
+Peripatopsis_bolandi	SRR13614438	PH1	0.690	ok
+Peripatopsis_bolandi	SRR13614438	PH2	0.537	ok
+Peripatopsis_bolandi	SRR13614438	Hc	0.861	ok
+Peripatopsis_bolandi	SRR13614438	PEPm	0.918	ok
+Peripatopsis_bolandi	SRR13614438	PM2	0.929	ok
+Peripatopsis_bolandi	SRR13614438	Ppd	0.556	ok
+Peripatopsis_bolandi	SRR13614438	AEPt	0.306	coverage 0.31
+Peripatoides_aurorbis	ERR17004631	Vg	0.989	frameshift
+Peripatoides_aurorbis	ERR17004631	PH1	0.945	frameshift
+Peripatoides_aurorbis	ERR17004631	PH2	0.822	frameshift
+Peripatoides_aurorbis	ERR17004631	Ppd	0.987	ok
+Peripatoides_aurorbis	ERR17004631	Hc	0.995	ok
+Peripatoides_aurorbis	ERR17004631	AEPt	1.000	ok
+Peripatoides_aurorbis	ERR17004631	PEPm	1.000	ok
+Peripatoides_aurorbis	ERR17004631	PM2	0.929	ok
+Peripatoides_aurorbis	ERR17004632	Vg	0.984	ok
+Peripatoides_aurorbis	ERR17004632	PH1	0.936	frameshift
+Peripatoides_aurorbis	ERR17004632	PH2	0.907	frameshift
+Peripatoides_aurorbis	ERR17004632	Hc	0.995	ok
+Peripatoides_aurorbis	ERR17004632	Ppd	0.987	ok
+Peripatoides_aurorbis	ERR17004632	AEPt	1.000	ok
+Peripatoides_aurorbis	ERR17004632	PEPm	1.000	ok
+Peripatoides_aurorbis	ERR17004632	PM2	0.929	ok
+Macroperipatus_valerioi	SRR13614428	Hc	0.902	ok
+Macroperipatus_valerioi	SRR13614428	Vg	0.104	frameshift
+Macroperipatus_valerioi	SRR13614428	AEPt	0.294	coverage 0.29
+Macroperipatus_valerioi	SRR13614428	PM1	0.129	coverage 0.13
+Epiperipatus_vagans	SRR13614432	PH1	0.533	ok
+Epiperipatus_vagans	SRR13614432	Hc	0.978	ok
+Epiperipatus_vagans	SRR13614432	PH2	0.402	coverage 0.40
+Epiperipatus_vagans	SRR13614432	Vg	0.231	coverage 0.23
+Epiperipatus_vagans	SRR13614432	PM2	0.816	ok
+Epiperipatus_vagans	SRR13614432	AEPt	0.794	ok
+Epiperipatus_vagans	SRR13614432	PEPm	0.745	ok
+Epiperipatus_vagans	SRR13614432	Ppd	0.504	ok
+Epiperipatus_vagans	SRR13614432	PM1	0.504	ok
+Epiperipatus_trinidadensis	SRR13614433	Vg	0.391	coverage 0.39
+Epiperipatus_trinidadensis	SRR13614433	Hc	1.000	ok
+Epiperipatus_trinidadensis	SRR13614433	Ppd	0.571	ok
+Epiperipatus_trinidadensis	SRR13614433	PEPm	0.730	ok
+Epiperipatus_trinidadensis	SRR13614433	PM2	0.255	coverage 0.25
+Epiperipatus_trinidadensis	SRR13614433	AEPt	0.218	coverage 0.22
+Epiperipatus_trinidadensis	SRR13614433	PM1	0.190	coverage 0.19
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	Vg	1.000	frameshift
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	PH1	0.773	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	PH2	0.643	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	Hc	1.000	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	PM2	1.000	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	PM1	0.982	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	AEPt	0.794	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	PEPm	0.739	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	Ppd	0.259	coverage 0.26
+Peripatus_juanensis	SRR13614435	Hc	0.908	ok
+Peripatus_juanensis	SRR13614435	Vg	0.137	coverage 0.14
+Peripatus_juanensis	SRR13614435	AEPt	0.244	coverage 0.24
+Peripatus_juanensis	SRR13614435	PEPm	0.264	coverage 0.26
+Peripatus_juanensis	SRR13614435	PM1	0.292	coverage 0.29
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	Hc	0.874	ok
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	PH1	0.172	coverage 0.17
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	PM2	0.509	ok
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	PEPm	0.333	coverage 0.33
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	AEPt	0.249	frameshift
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	Ppd	0.170	coverage 0.17
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	PM1	0.115	coverage 0.11
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	Vg	0.978	ok
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	PH2	0.971	ok
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	PH1	1.000	ok
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	PM2	1.000	ok
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	Ppd	1.000	ok
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	PM1	0.979	ok
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	AEPt	1.000	ok
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	Hc	0.431	coverage 0.43
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	PEPm	0.487	coverage 0.49
+Metaperipatus_inae	SRR13614424	Vg	0.905	ok
+Metaperipatus_inae	SRR13614424	PH1	0.957	ok
+Metaperipatus_inae	SRR13614424	Ppd	0.987	ok
+Metaperipatus_inae	SRR13614424	Hc	0.874	ok
+Metaperipatus_inae	SRR13614424	AEPt	1.000	ok
+Metaperipatus_inae	SRR13614424	PEPm	1.000	ok
+Metaperipatus_inae	SRR13614424	PH2	0.672	not reciprocal (best hit TRINITY_DN29_c0_g1)
+Metaperipatus_inae	SRR13614424	PM2	1.000	ok
+Metaperipatus_inae	SRR13614424	PM1	0.150	coverage 0.15
+Opisthopatus_highveldi	SRR13614447	Hc	0.420	coverage 0.42
+Opisthopatus_highveldi	SRR13614447	PM1	0.216	coverage 0.22
+Occiperipatoides_gilesii	SRR13614423	PH1	0.866	ok
+Occiperipatoides_gilesii	SRR13614423	PH2	0.788	ok
+Occiperipatoides_gilesii	SRR13614423	Vg	0.527	ok
+Occiperipatoides_gilesii	SRR13614423	PEPm	0.972	ok
+Occiperipatoides_gilesii	SRR13614423	Hc	0.554	ok
+Occiperipatoides_gilesii	SRR13614423	PM2	1.000	ok
+Occiperipatoides_gilesii	SRR13614423	AEPt	0.512	ok
+Occiperipatoides_gilesii	SRR13614423	Ppd	0.357	coverage 0.36
+Euperipatoides_kanangrensis	SRR13614431	Hc	0.945	ok
+Euperipatoides_kanangrensis	SRR13614431	PEPm	0.299	coverage 0.30
+Epiperipatus_broadwayi	GCA_028023455.1	Vg	1.000	ok
+Epiperipatus_broadwayi	GCA_028023455.1	PH1	0.997	frameshift
+Epiperipatus_broadwayi	GCA_028023455.1	PH2	0.939	frameshift
+Epiperipatus_broadwayi	GCA_028023455.1	Hc	1.000	ok
+Epiperipatus_broadwayi	GCA_028023455.1	PM2	1.000	ok
+Epiperipatus_broadwayi	GCA_028023455.1	PM1	0.981	ok
+Epiperipatus_broadwayi	GCA_028023455.1	Ppd	1.000	ok
+Epiperipatus_broadwayi	GCA_028023455.1	AEPt	1.000	ok
+Epiperipatus_broadwayi	GCA_028023455.1	PEPm	1.000	ok
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	AEPt	0.249	frameshift corrected, but covers < 0.5 of the query
+Euperipatoides_rowelli	GKOH	Hc	0.956	ok
+Peripatoides_aurorbis	ERR17004632	PH1	0.936	frameshift corrected, but stop/frame fails
+Peripatoides_aurorbis	ERR17004632	PH2	0.907	frameshift corrected, but stop/frame fails
+Principapillatus_hitoyensis	GKOL	PM2	0.435	frameshift corrected, but covers < 0.5 of the query
+Principapillatus_hitoyensis	GKOP	PM2	0.435	frameshift corrected, but covers < 0.5 of the query
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	PM2	0.864	ok
+Oroperipatus_eisenii	SRR13614446	Vg	0.947	ok
+Peripatoides_aurorbis	ERR17004631	PH1	0.779	ok
+Peripatoides_aurorbis	ERR17004631	PH2	0.517	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	Vg	0.947	ok
+Epiperipatus_broadwayi	GCA_028023455.1	PH2	0.928	ok

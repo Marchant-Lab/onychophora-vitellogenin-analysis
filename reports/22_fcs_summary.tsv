@@ -1,0 +1,27 @@
+item	value
+GX action EXCLUDE	3151 transcripts
+GX contaminant (division | top taxon) fung:microsporidians | 100	279
+GX contaminant (division | top taxon) anml:insects | 100	158
+GX contaminant (division | top taxon) anml:insects | 98	91
+GX contaminant (division | top taxon) anml:insects | 97	67
+GX contaminant (division | top taxon) anml:insects | 96	62
+GX contaminant (division | top taxon) anml:insects | 81	47
+GX contaminant (division | top taxon) fung:microsporidians | 98	47
+GX contaminant (division | top taxon) anml:insects | 95	46
+GX contaminant (division | top taxon) anml:insects | 85	44
+GX contaminant (division | top taxon) anml:insects | 54	43
+GX contaminant (division | top taxon) anml:insects | 90	43
+GX contaminant (division | top taxon) anml:insects | 83	42
+GX contaminant (division | top taxon) anml:insects | 60	42
+GX contaminant (division | top taxon) anml:insects | 70	42
+GX contaminant (division | top taxon) anml:insects | 88	41
+adaptor/vector hits	0
+article gene Vg (TRINITY_DN206_c0_g1) flagged	no
+article gene MTP (TRINITY_DN386_c0_g1) flagged	no
+article gene apoLp (TRINITY_DN1190_c0_g1) flagged	no
+article gene apoLp-2 (TRINITY_DN566_c0_g2) flagged	no
+article gene VgR-like (TRINITY_DN5394_c0_g1) flagged	no
+article gene PH1-like (TRINITY_DN29_c0_g1) flagged	no
+article gene PH2-like (TRINITY_DN3942_c0_g1) flagged	no
+article gene PM2-like (TRINITY_DN56_c0_g1) flagged	no
+article gene PM1-like (TRINITY_DN5_c0_g1) flagged	no

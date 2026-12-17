@@ -1,0 +1,7 @@
+record	decision	n_edits	edits(op@pos)	context_ok
+Eoperipatus_sp_LH-2012|GJGP|LpR-a	rejected	1	insert@234	False
+Ooperipatus_hispidus|GJGO|LpR-a	rejected	1	insert@194	False
+Peripatoides_novaezealandiae|GESH|LpR-a	rejected	2	delete@214,replace@254	False,False
+Eoperipatus_sp_LH-2012|GJGP|LpR-b	rejected	0		
+Ooperipatus_hispidus|GJGO|LpR-b	rejected	0		
+Eoperipatus_sp_LH-2012|SRR14868528|LpR-b	rejected	0		

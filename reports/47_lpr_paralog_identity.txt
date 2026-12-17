@@ -1,0 +1,1 @@
+AND|Andean_peripatid|DN166_c1_g2 vs AND|Andean_peripatid|DN166_c1_g1: identity 65.7% over 618 aligned positions (lengths 859 and 627 aa)

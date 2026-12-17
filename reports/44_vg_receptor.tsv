@@ -1,0 +1,7 @@
+gene	length_aa	ORF_type	LDLa	YWTD	LDLa_clusters	TPM_A2	TPM_A3	best_SwissProt_hit	placement
+DN9391_c1_g1	4503	complete	27	15	4	9.6	17.4	LRP1_CHICK 44.1%	support 96.8/96	nearest references: LRP1_Homo_sapiens, LRP2_Homo_sapiens
+DN5394_c0_g1	3988	5prime_partial	26	5	3	4.6	4.2	LRP2_MOUSE 42.8%	support 96.8/96	nearest references: LRP1_Homo_sapiens, LRP2_Homo_sapiens
+DN327_c0_g1	2166	complete	9	1	1	14.3	15.5	SORL_CHICK 40.8%	support 51.7/81	nearest references: RME-2_Caenorhabditis_elegans, SORL1_Homo_sapiens, VgR_Acyrthosiphon_pisum, VgR_Apis_mellifera, VgR_Bombyx_mandarina, VgR_Daphnia_magna, VgR_Drosophila_melanogaster, VgR_Locusta_migratoria, VgR_Macrobrachium_rosenbergii, VgR_Oppiella_nova, VgR_Penaeus_monodon, VgR_Rhyparobia_maderae, VgR_Solenopsis_invicta
+DN166_c1_g2	860	complete	8	4	1	12.1	11.9	LDLR_BOVIN 42.5%	support 98.7/99	nearest references: LpR1_Drosophila_melanogaster, LpR2_Drosophila_melanogaster, LpR_Aedes_aegypti, LpR_Blattella_germanica, LpR_Bombyx_mori, LpR_Lepeophtheirus_salmonis, LpR_Locusta_migratoria
+DN166_c1_g1	628	complete	6	3	1	82.3	16.9	LDLR_HUMAN 36.5%	support 98.7/99	nearest references: LpR1_Drosophila_melanogaster, LpR2_Drosophila_melanogaster, LpR_Aedes_aegypti, LpR_Blattella_germanica, LpR_Bombyx_mori, LpR_Lepeophtheirus_salmonis, LpR_Locusta_migratoria
+DN44739_c0_g1	393	internal	2	2	1	0.6	0.7	LRP6_HUMAN 53.8%	support 99.9/98	nearest references: LRP4_Drosophila_melanogaster, LRP4_Homo_sapiens, LRP6_Homo_sapiens

@@ -1,0 +1,26 @@
+== (1a) FCS-GX 'insects' division: A2 vs A3 expression (cricket contamination would be A2-biased)
+insects division: 2058 transcripts; summed TPM A2 21747.1, A3 19934.4
+orthopteran top hit: 27 transcripts; summed TPM A2 219.2, A3 143.7
+insects-division transcripts > 10x higher in A2: 131; > 10x higher in A3: 123
+LLTP genes flagged by FCS-GX: none
+
+== (1b) nearest relatives of DN1190 in LLTP tree A (smallest clade with >= 6 tips)
+   Onychophora_Peripatidae_sp_Andean_DN1190_c0_g1
+   Onychophora_Peripatidae_sp._Panama_MCZ_IZ_141128_SRR13614442_TRINITY_DN229_c0_g1_i11_380-10434
+   Onychophora_Principapillatus_hitoyensis_GKOK_GKOK01000701.1_95-10142
+   Onychophora_Principapillatus_hitoyensis_GKOP_GKOP01006075.1_95-10142
+   Onychophora_Principapillatus_hitoyensis_GKOP_GKOP01006076.1_95-10142
+   Onychophora_Peripatidae_sp._MCZ_IZ_141132_SRR13614443_TRINITY_DN23258_c13_g1_i12_123-10164
+
+== (2) GenBank record of the E. rowelli TSA GKOI01
+  DEFINITION  TSA: Euperipatoides rowelli isolate ER_AB1, transcriptome shotgun
+  Assembly Name         :: Euperipatoides rowelli: gut
+  /isolate="ER_AB1"
+  /sex="male"
+  /tissue_type="midgut"
+  /dev_stage="adult"
+  /geo_loc_name="Australia: Tallaganda State Forest, NSW"
+  /collection_date="2016"
+
+== (4) LLTP genes located in the E. rowelli genome GCA_003024985.2 (step 08; domains)
+  GCA_003024985.2:PXIH01S0005600.1:41-19134	285	MTP_lip_bd

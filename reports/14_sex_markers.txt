@@ -1,0 +1,65 @@
+== MALE-like: 29 genes (max TPM>=5); summed TPM A2=812 A3=669; >2x in A2: 8, >2x in A3: 0
+   TRINITY_DN2415_c0_g1   A2=    425.4 A3=    415.8 log2FC=  0.03  Tubulin alpha chain, testis-specific (99%)
+   TRINITY_DN441_c0_g1    A2=    104.2 A3=     58.4 log2FC=  0.82  Tektin-4 (46%)
+   TRINITY_DN2123_c0_g1   A2=     30.9 A3=     23.6 log2FC=  0.38  Spermine synthase (46%)
+   TRINITY_DN315_c0_g1    A2=     21.0 A3=     22.9 log2FC= -0.12  Sperm surface protein Sp17 (37%)
+   TRINITY_DN9074_c1_g1   A2=     19.7 A3=     18.5 log2FC=  0.08  Intraflagellar transport protein 88 homolog (63%)
+   TRINITY_DN3600_c0_g1   A2=     11.2 A3=     14.8 log2FC= -0.37  63 kDa sperm flagellar membrane protein (25%)
+   TRINITY_DN31405_c0_g3  A2=      9.8 A3=     14.4 log2FC= -0.52  Sperm-egg fusion protein Juno (38%)
+   TRINITY_DN75926_c0_g1  A2=     13.4 A3=     11.0 log2FC=  0.27  Cilia- and flagella-associated protein 20 (97%)
+   TRINITY_DN68520_c0_g1  A2=     12.8 A3=      8.3 log2FC=  0.56  Sperm-associated antigen 7 (51%)
+   TRINITY_DN11147_c0_g1  A2=     12.4 A3=      8.1 log2FC=  0.56  Motile sperm domain-containing protein 1 (44%)
+   TRINITY_DN77095_c0_g1  A2=     11.7 A3=     11.6 log2FC=  0.01  Intraflagellar transport protein 25 homolog (43%)
+   TRINITY_DN4364_c0_g1   A2=     11.3 A3=      9.5 log2FC=  0.23  Sperm flagella and cilia-associated protein 1 (45%)
+   TRINITY_DN7058_c0_g1   A2=     10.8 A3=      6.4 log2FC=  0.67  Dual specificity testis-specific protein kinase 2 (48%)
+   TRINITY_DN2000_c0_g1   A2=     10.2 A3=      2.5 log2FC=  1.68  Tektin-3 (48%)
+   TRINITY_DN42820_c0_g1  A2=     10.0 A3=      0.0 log2FC=  3.46  Cilia- and flagella-associated protein 276 (34%)
+== FEMALE-like: 5 genes (max TPM>=5); summed TPM A2=470 A3=358; >2x in A2: 1, >2x in A3: 1
+   TRINITY_DN1190_c0_g1   A2=    388.9 A3=    209.0 log2FC=  0.89  Vitellogenin (24%)
+   TRINITY_DN5281_c0_g3   A2=      4.2 A3=     87.4 log2FC= -4.09  Chorion peroxidase (38%)
+   TRINITY_DN206_c0_g1    A2=     40.9 A3=     41.0 log2FC= -0.01  Vitellogenin-2 (20%)
+   TRINITY_DN3193_c0_g2   A2=     22.6 A3=     14.0 log2FC=  0.65  Bcl-2-related ovarian killer protein homolog A (43%)
+   TRINITY_DN8336_c0_g1   A2=     13.9 A3=      6.3 log2FC=  1.02  Chorion peroxidase (38%)
+
+== strongest A2-only and A3-only annotated genes (TPM>=20 in one, <1 in the other)
+ A2-only: 10 genes
+   TRINITY_DN10333_c0_g3  A2=     74.2 A3=      0.9  DBH-like monooxygenase protein 1 homolog
+   TRINITY_DN78221_c0_g1  A2=     44.5 A3=      0.0  Spore wall protein 3
+   TRINITY_DN75427_c0_g1  A2=     39.7 A3=      0.3  Cysteine-rich venom protein pseudechetoxin-like
+   TRINITY_DN77618_c0_g1  A2=     38.1 A3=      0.0  Histone H4
+   TRINITY_DN75874_c0_g1  A2=     31.2 A3=      0.0  Histone H2A
+   TRINITY_DN2742_c0_g1   A2=     31.2 A3=      0.3  Serine protease filzig
+   TRINITY_DN1121_c0_g1   A2=     24.3 A3=      0.0  Zwei Ig domain protein zig-4
+   TRINITY_DN601_c0_g1    A2=     23.5 A3=      0.0  Genome polyprotein
+   TRINITY_DN74806_c0_g1  A2=     22.7 A3=      0.0  Spore wall and anchoring disk complex protein EnP1
+   TRINITY_DN68803_c0_g1  A2=     22.7 A3=      0.8  Deacylase AADAC
+ A3-only: 1 genes
+   TRINITY_DN8671_c0_g1   A2=      0.0 A3=    130.5  Serum amyloid A protein
+
+== developmental regulators (embryos in utero would raise these)
+ 28 genes; summed TPM A2=94.7 A3=96.8; >2x A2: 3, >2x A3: 5
+   TRINITY_DN5065_c0_g1   A2=    19.0 A3=    21.0 log2FC= -0.14  Twisted gastrulation protein homolog 1
+   TRINITY_DN4950_c0_g1   A2=    10.3 A3=     7.2 log2FC=  0.47  Homeobox protein Hox-D3
+   TRINITY_DN5138_c0_g1   A2=     6.9 A3=     5.6 log2FC=  0.27  Homeotic protein distal-less
+   TRINITY_DN7199_c0_g1   A2=     6.1 A3=     4.4 log2FC=  0.40  Homeobox protein Hox-A2
+   TRINITY_DN15367_c0_g1  A2=     2.2 A3=     5.9 log2FC= -1.09  Protein Wnt-6
+   TRINITY_DN65000_c0_g1  A2=     4.9 A3=     4.6 log2FC=  0.09  Protein patched homolog 2.S
+   TRINITY_DN27123_c0_g1  A2=     4.7 A3=     0.0 log2FC=  2.51  Paired box pox-neuro protein
+   TRINITY_DN61748_c0_g1  A2=     2.0 A3=     4.5 log2FC= -0.88  Twist-related protein 2
+   TRINITY_DN31372_c0_g1  A2=     0.9 A3=     4.5 log2FC= -1.51  Escargot/snail protein homolog (Fragment)
+   TRINITY_DN47659_c0_g1  A2=     0.0 A3=     4.3 log2FC= -2.40  Protein Wnt-2
+   TRINITY_DN4534_c0_g1   A2=     4.2 A3=     4.1 log2FC=  0.02  Paired box protein Pax-6
+   TRINITY_DN3191_c0_g2   A2=     3.9 A3=     2.9 log2FC=  0.33  Protein Wnt-10a
+   TRINITY_DN27123_c0_g2  A2=     3.4 A3=     0.0 log2FC=  2.15  Paired box protein Pax-6
+   TRINITY_DN3329_c1_g1   A2=     3.2 A3=     3.1 log2FC=  0.04  Homeobox protein Hox-A1 (Fragment)
+   TRINITY_DN3606_c0_g1   A2=     3.1 A3=     3.2 log2FC= -0.02  Homeobox protein Hox-A4
+   TRINITY_DN2070_c0_g2   A2=     2.6 A3=     3.0 log2FC= -0.15  Protein Wnt-5a
+   TRINITY_DN2070_c0_g1   A2=     1.8 A3=     3.0 log2FC= -0.51  Protein Wnt-7b
+   TRINITY_DN76230_c0_g1  A2=     2.8 A3=     0.0 log2FC=  1.91  Protein Wnt-2
+   TRINITY_DN5083_c0_g1   A2=     1.6 A3=     2.6 log2FC= -0.46  Homeobox protein engrailed-1-B (Fragment)
+   TRINITY_DN74897_c0_g1  A2=     2.6 A3=     2.3 log2FC=  0.11  Protein Wnt-16
+   TRINITY_DN12007_c0_g1  A2=     0.1 A3=     2.2 log2FC= -1.51  Protein Wnt-11b-2
+   TRINITY_DN24222_c0_g1  A2=     1.5 A3=     1.8 log2FC= -0.15  Homeobox protein abdominal-B
+   TRINITY_DN13055_c0_g1  A2=     1.7 A3=     0.7 log2FC=  0.71  Escargot/snail protein homolog (Fragment)
+   TRINITY_DN78983_c0_g1  A2=     1.5 A3=     1.7 log2FC= -0.11  Homeobox protein abdominal-A homolog
+   TRINITY_DN36795_c0_g1  A2=     1.4 A3=     1.1 log2FC=  0.16  Protein twisted gastrulation

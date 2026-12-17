@@ -1,0 +1,6 @@
+item	value
+BUSCO genes with a RELAX result	824
+relaxed (k < 1), p < 0.05	64
+relaxed (k < 1), BH q < 0.05	20
+intensified (k > 1), p < 0.05	118
+intensified (k > 1), BH q < 0.05	43

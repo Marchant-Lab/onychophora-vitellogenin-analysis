@@ -1,0 +1,4 @@
+gene	RELAX_k	RELAX_p	RELAX_q	k_percentile_in_BUSCO_background	BUSTED_p	BUSTED_q	aBSREL_FG_branches_p<0.05
+Hc	0.682	0.135	0.269	15.6	0.5	0.5	1
+Vg	1.07	0.385	0.385	62.3	0.5	0.5	0
+# BUSCO background: 822 genes; RELAX k median 1, 2.5-97.5% 0.132-6.69

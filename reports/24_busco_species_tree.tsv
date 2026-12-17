@@ -1,0 +1,28 @@
+taxon	dataset	family	reproductive_mode	single_copy_BUSCOs	genes_in_matrix
+Eoperipatus sp. LH-2012	SRR14868528	Peripatidae	lecithotrophic viviparous	788	300
+Eoperipatus totoro	SRR14561348	Peripatidae	lecithotrophic viviparous	854	278
+Epiperipatus broadwayi	GCA_028023455.1	Peripatidae	placentotrophic	879	286
+Epiperipatus trinidadensis	SRR13614433	Peripatidae	placentotrophic	544	275
+Epiperipatus vagans	SRR13614432	Peripatidae	placentotrophic	619	269
+Macroperipatus valerioi	SRR13614428	Peripatidae	placentotrophic	382	251
+Oroperipatus eisenii	SRR13614446	Peripatidae	placentotrophic	402	246
+Peripatidae sp. Andean	ONI	Peripatidae	placentotrophic	904	303
+Peripatidae sp. MCZ IZ 141132	SRR13614443	Peripatidae	placentotrophic	473	240
+Peripatidae sp. MCZ IZ 141458	SRR13614444	Peripatidae	placentotrophic	568	278
+Peripatidae sp. Panama MCZ IZ 141128	SRR13614442	Peripatidae	placentotrophic	567	276
+Peripatus juanensis	SRR13614435	Peripatidae	placentotrophic	277	205
+Peripatus solorzanoi	SRR13614434	Peripatidae	placentotrophic	462	275
+Peripatus sp. MCZ IZ 46445	SRR13614437	Peripatidae	placentotrophic	299	233
+Principapillatus hitoyensis	GKON	Peripatidae	placentotrophic	880	296
+Euperipatoides kanangrensis	SRR13614431	Peripatopsidae	mode to check (congener of E. rowelli)	105	76
+Euperipatoides rowelli	GKOI	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	884	288
+Metaperipatus inae	SRR13614424	Peripatopsidae	matrotrophic viviparous (placental stalk; to check)	661	283
+Occiperipatoides gilesii	SRR13614423	Peripatopsidae	mode to check	420	244
+Ooperipatellus sp. RF-2019	SRR8627697	Peripatopsidae	oviparous	256	176
+Ooperipatus hispidus	SRR14868530	Peripatopsidae	oviparous	787	303
+Opisthopatus highveldi	SRR13614447	Peripatopsidae	mode to check	163	123
+Peripatoides aurorbis	ERR17004632	Peripatopsidae	viviparous (mode to check)	343	113
+Peripatoides novaezealandiae	GESH	Peripatopsidae	viviparous (mode to check)	368	209
+Peripatopsidae sp. MCZ IZ 141416	SRR13614441	Peripatopsidae	oviparous (Baker et al. 2021)	540	270
+Peripatopsis bolandi	SRR13614438	Peripatopsidae	viviparous (mode to check)	681	270
+Phallocephale tallagandensis	GJGN	Peripatopsidae	viviparous (mode to check)	681	282

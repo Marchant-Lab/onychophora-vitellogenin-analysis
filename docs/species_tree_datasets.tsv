@@ -1,0 +1,42 @@
+dataset	source	taxon	family	reproductive_mode	note
+ONI	ours	Peripatidae sp. Andean	Peripatidae	placentotrophic	this study (05 BUSCO)
+GKOF	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	best TSA per species kept
+GKOG	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	
+GKOH	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	
+GKOI	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	
+GJKN	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	
+GJKO	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	
+GKOJ	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	
+GKOK	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	
+GKOL	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	
+GKOM	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	
+GKON	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	
+GKOO	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	
+GKOP	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	
+GJGP	tsa	Eoperipatus sp. LH-2012	Peripatidae	lecithotrophic viviparous	
+GJGO	tsa	Ooperipatus hispidus	Peripatopsidae	oviparous	
+GJGN	tsa	Phallocephale tallagandensis	Peripatopsidae	viviparous (mode to check)	
+GESH	tsa	Peripatoides novaezealandiae	Peripatopsidae	viviparous (mode to check)	
+SRR14561348	phase2	Eoperipatus totoro	Peripatidae	lecithotrophic viviparous	
+SRR14868528	phase2	Eoperipatus sp. LH-2012	Peripatidae	lecithotrophic viviparous	
+SRR13614444	phase2	Peripatidae sp. MCZ IZ 141458	Peripatidae	placentotrophic	Boyaca, Colombia
+SRR13614446	phase2	Oroperipatus eisenii	Peripatidae	placentotrophic	
+SRR13614434	phase2	Peripatus solorzanoi	Peripatidae	placentotrophic	
+SRR8627697	phase2	Ooperipatellus sp. RF-2019	Peripatopsidae	oviparous	
+SRR14868530	phase2	Ooperipatus hispidus	Peripatopsidae	oviparous	
+SRR13614441	phase2	Peripatopsidae sp. MCZ IZ 141416	Peripatopsidae	oviparous (Baker et al. 2021)	
+SRR13614438	phase2	Peripatopsis bolandi	Peripatopsidae	viviparous (mode to check)	
+ERR17004631	phase2	Peripatoides aurorbis	Peripatopsidae	viviparous (mode to check)	Iso-Seq
+ERR17004632	phase2	Peripatoides aurorbis	Peripatopsidae	viviparous (mode to check)	Iso-Seq
+SRR13614428	phase2	Macroperipatus valerioi	Peripatidae	placentotrophic	phase 2b
+SRR13614432	phase2	Epiperipatus vagans	Peripatidae	placentotrophic	phase 2b
+SRR13614433	phase2	Epiperipatus trinidadensis	Peripatidae	placentotrophic	phase 2b
+SRR13614442	phase2	Peripatidae sp. Panama MCZ IZ 141128	Peripatidae	placentotrophic	phase 2b
+SRR13614435	phase2	Peripatus juanensis	Peripatidae	placentotrophic	phase 2b
+SRR13614437	phase2	Peripatus sp. MCZ IZ 46445	Peripatidae	placentotrophic	phase 2b
+SRR13614443	phase2	Peripatidae sp. MCZ IZ 141132	Peripatidae	placentotrophic	phase 2b
+SRR13614424	phase2	Metaperipatus inae	Peripatopsidae	matrotrophic viviparous (placental stalk; to check)	phase 2b
+SRR13614447	phase2	Opisthopatus highveldi	Peripatopsidae	mode to check	phase 2b
+SRR13614423	phase2	Occiperipatoides gilesii	Peripatopsidae	mode to check	phase 2b
+SRR13614431	phase2	Euperipatoides kanangrensis	Peripatopsidae	mode to check (congener of E. rowelli)	phase 2b
+GCA_028023455.1	genome	Epiperipatus broadwayi	Peripatidae	placentotrophic	Sato et al. 2023

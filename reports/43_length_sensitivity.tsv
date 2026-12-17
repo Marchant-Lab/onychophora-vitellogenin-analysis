@@ -1,0 +1,5 @@
+design	gene	codons	RELAX_k	background_genes	background_median_codons	k_pctl_all	similar_length_genes	k_pctl_similar_length	rho_length_abslogk	rho_length_p	sig_p05_short_tercile	sig_p05_mid_tercile	sig_p05_long_tercile
+main	Vg	1693	1.17	824	323	63.6	44	61.4	-0.148	-0.014	22.3%	21.5%	22.5%
+main	Hc	686	1.17	824	323	63.5	367	61.6	-0.148	-0.014	22.3%	21.5%	22.5%
+reduced_yolk	Vg	1693	1.07	822	323	62.3	45	55.6	-0.171	0.006	18.6%	23.4%	20.1%
+reduced_yolk	Hc	686	0.682	822	323	15.6	367	10.6	-0.171	0.006	18.6%	23.4%	20.1%

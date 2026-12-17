@@ -1,0 +1,7 @@
+true_k	replicates	detected_relaxation_p<0.05	detected_intensification_p<0.05	median_estimated_k	share_estimated_k>=observed_1.167
+1	49	0.082	0.000	0.971	0.000
+0.9	50	0.520	0.000	0.895	0.000
+0.8	50	0.980	0.000	0.790	0.000
+0.7	50	1.000	0.000	0.699	0.000
+0.5	50	1.000	0.000	0.506	0.000
+0.3	50	0.980	0.000	0.310	0.000

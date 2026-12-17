@@ -1,0 +1,7 @@
+# results and inputs are regenerated or downloaded by the scripts
+data/
+results/
+logs/
+work/
+tmp/
+__pycache__/

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the associated article and this repository."
+title: "onychophora-vitellogenin: analysis code for 'Vitellogenin is retained under purifying selection after the origin of placentotrophy in velvet worms (Onychophora)'"
+type: software
+authors:
+  - family-names: Marchant
+    given-names: Sergio
+    affiliation: "Universidad Industrial de Santander"
+  - family-names: Hernández-Díaz
+    given-names: Nathaly
+    affiliation: "Universidad Industrial de Santander"
+  - family-names: Ramírez-Pinilla
+    given-names: Martha Patricia
+    affiliation: "Universidad Industrial de Santander"
+repository-code: "https://github.com/Marchant-Lab/onychophora-vitellogenin-analysis"
+license: MIT
+keywords: [Onychophora, vitellogenin, placentotrophy, molecular evolution, large lipid transfer proteins]

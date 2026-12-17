@@ -1,0 +1,43 @@
+gene	design	model	run	logL_alternative	k	p	max_omega	max_omega_site_share	best
+Vg	main	default	original	-26446.30	1.17	0.0107	3.62	0.0115	yes
+Vg	main	default	rep1 (10 starts)	-26447.84	1.26	0.0129	1.01	0.137	
+Vg	main	default	rep2 (10 starts)	-26447.87	1.23	0.0111	1	0.143	
+Vg	main	default	rep3 (10 starts)	-26447.21	1.2	0.00855	2.23	0.0334	
+Vg	main	SRV+MH	rep1 (10 starts)	-26348.30	1.18	0.0361	1	0.0113	
+Vg	main	SRV+MH	rep2 (10 starts)	-26347.26	1.15	0.0269	5.33	0	yes
+Vg	main	SRV+MH	rep3 (10 starts)	-26347.37	1.14	0.0273	1.2	0.0247	
+Vg	reduced_yolk	default	original	-26464.65	1.07	0.385	1.02	0.161	
+Vg	reduced_yolk	default	rep1 (10 starts)	-26463.55	1.06	0.58	11	0.00192	yes
+Vg	reduced_yolk	default	rep2 (10 starts)	-26465.00	1.07	0.518	1.28	0.111	
+Vg	reduced_yolk	default	rep3 (10 starts)	-26464.53	1.12	0.336	1.01	0.124	
+Vg	reduced_yolk	SRV+MH	rep1 (10 starts)	-26352.19	1.05	0.427	1	0	
+Vg	reduced_yolk	SRV+MH	rep2 (10 starts)	-26353.90	1.07	0.3	3.8	0	
+Vg	reduced_yolk	SRV+MH	rep3 (10 starts)	-26351.08	1.1	0.574	7.65	0	yes
+Hc	main	default	original	-15351.50	1.17	0.283	21.6	0.00502	
+Hc	main	default	rep1 (10 starts)	-15352.46	18.3	0.793	1e+10	0.00112	
+Hc	main	default	rep2 (10 starts)	-15351.38	1.2	0.235	32.5	0.00361	yes
+Hc	main	default	rep3 (10 starts)	-15359.38	1.14	0.102	3	0.0691	
+Hc	main	SRV+MH	rep1 (10 starts)	-15209.08	1.56	0.00184	1	0.108	
+Hc	main	SRV+MH	rep2 (10 starts)	-15206.50	1.34	0.00435	13.4	0	
+Hc	main	SRV+MH	rep3 (10 starts)	-15206.03	1.35	0.00345	1	0.00453	yes
+Hc	reduced_yolk	default	original	-15359.08	0.682	0.135	17.8	0.00839	yes
+Hc	reduced_yolk	default	rep1 (10 starts)	-15362.96	1.08	0.293	2.79	0.0786	
+Hc	reduced_yolk	default	rep2 (10 starts)	-15362.98	1.07	0.332	2.9	0.0751	
+Hc	reduced_yolk	default	rep3 (10 starts)	-15360.71	0.695	0.143	19.9	0.00749	
+Hc	reduced_yolk	SRV+MH	rep1 (10 starts)	-15214.80	1.3	0.0165	1	0.0858	
+Hc	reduced_yolk	SRV+MH	rep2 (10 starts)	-15211.72	1.22	0.023	1	0	yes
+Hc	reduced_yolk	SRV+MH	rep3 (10 starts)	-15214.94	1.31	0.0193	8.56	0	
+LpR-a	main	default	original	-12914.41	0.275	7.17e-05	2.6e+03	0.00403	yes
+LpR-a	main	default	rep1 (10 starts)	-12914.42	0.279	7.19e-05	2.34e+03	0.00403	
+LpR-a	main	default	rep2 (10 starts)	-12914.43	0.282	7.3e-05	2.25e+03	0.00402	
+LpR-a	main	default	rep3 (10 starts)	-12934.07	1.02	0.796	4.37	0.0392	
+LpR-a	main	SRV+MH	rep1 (10 starts)	-12801.22	1.18	0.103	10.6	0	yes
+LpR-a	main	SRV+MH	rep2 (10 starts)	-12804.15	1.11	0.145	10.5	0	
+LpR-a	main	SRV+MH	rep3 (10 starts)	-12804.16	1.11	0.146	10.4	0	
+LpR-a	reduced_yolk	default	original	-12935.07	0.982	0.726	4.88	0.0368	
+LpR-a	reduced_yolk	default	rep1 (10 starts)	-12916.56	0.33	8.18e-05	2.57e+03	0.00436	
+LpR-a	reduced_yolk	default	rep2 (10 starts)	-12916.57	0.354	8.65e-05	1.62e+03	0.00412	
+LpR-a	reduced_yolk	default	rep3 (10 starts)	-12916.55	0.334	8.4e-05	2.57e+03	0.00416	yes
+LpR-a	reduced_yolk	SRV+MH	rep1 (10 starts)	-12796.64	1.06	0.559	1.92	0	
+LpR-a	reduced_yolk	SRV+MH	rep2 (10 starts)	-12796.01	1.06	0.488	7.65	0	yes
+LpR-a	reduced_yolk	SRV+MH	rep3 (10 starts)	-12796.06	1.04	0.682	1	0.029	

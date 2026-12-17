@@ -1,0 +1,10 @@
+gene	trinity_gene	system	note
+Vg	TRINITY_DN206_c0_g1	reproduction	vitellogenin, 1,676 aa complete (Table 2)
+Hc	TRINITY_DN0_c0_g1	respiration	hemocyanin, 641 aa complete, 94.4% to Epiperipatus Hc (step 25)
+PM1	TRINITY_DN5_c0_g1	slime	LRR slime protein PM1, complete (Table 3)
+PM2	TRINITY_DN56_c0_g1	slime	PM2 / mid-MW proline-rich, complete (Table 3)
+PH2	TRINITY_DN3942_c0_g1	slime	high-MW PH2, complete; repetitive core masked by ClipKIT in the alignment
+PH1	TRINITY_DN29_c0_g1	slime	high-MW PH1, 5' partial; conserved C-terminal region only
+PEPm	TRINITY_DN3350_c0_g1	slime	phosphoenolpyruvate mutase (2-AEP pathway)
+Ppd	TRINITY_DN7654_c0_g1	slime	phosphonopyruvate decarboxylase (2-AEP pathway)
+AEPt	TRINITY_DN79229_c0_g1	slime	2-aminoethylphosphonate transaminase (2-AEP pathway)

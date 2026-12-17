@@ -1,0 +1,82 @@
+species	dataset	gene	query_cov	status
+Euperipatoides_rowelli	GKOF	LpR-a	1.000	ok
+Euperipatoides_rowelli	GKOF	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Euperipatoides_rowelli	GKOG	LpR-a	1.000	ok
+Euperipatoides_rowelli	GKOG	LpR-b	1.000	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Euperipatoides_rowelli	GKOH	LpR-a	0.360	coverage 0.36
+Euperipatoides_rowelli	GKOH	LpR-b	0.951	not reciprocal (best hit TRINITY_DN9391_c1_g1)
+Euperipatoides_rowelli	GKOI	LpR-a	0.501	ok
+Euperipatoides_rowelli	GKOI	LpR-b	0.651	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Euperipatoides_rowelli	GJKN	LpR-a	1.000	ok
+Euperipatoides_rowelli	GJKN	LpR-b	1.000	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Euperipatoides_rowelli	GJKO	LpR-a	1.000	ok
+Euperipatoides_rowelli	GJKO	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Principapillatus_hitoyensis	GKOJ	LpR-a	1.000	ok
+Principapillatus_hitoyensis	GKOJ	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Principapillatus_hitoyensis	GKOK	LpR-a	1.000	ok
+Principapillatus_hitoyensis	GKOK	LpR-b	1.000	ok
+Principapillatus_hitoyensis	GKOL	LpR-a	1.000	ok
+Principapillatus_hitoyensis	GKOL	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Principapillatus_hitoyensis	GKOM	LpR-a	0.810	ok
+Principapillatus_hitoyensis	GKOM	LpR-b	0.949	ok
+Principapillatus_hitoyensis	GKON	LpR-a	1.000	ok
+Principapillatus_hitoyensis	GKON	LpR-b	1.000	ok
+Principapillatus_hitoyensis	GKOO	LpR-a	1.000	ok
+Principapillatus_hitoyensis	GKOO	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Principapillatus_hitoyensis	GKOP	LpR-a	1.000	ok
+Principapillatus_hitoyensis	GKOP	LpR-b	1.000	ok
+Eoperipatus_sp_LH-2012	GJGP	LpR-a	0.856	frameshift
+Eoperipatus_sp_LH-2012	GJGP	LpR-b	0.976	frameshift
+Ooperipatus_hispidus	GJGO	LpR-a	1.000	frameshift
+Ooperipatus_hispidus	GJGO	LpR-b	1.000	frameshift
+Phallocephale_tallagandensis	GJGN	LpR-a	0.704	ok
+Phallocephale_tallagandensis	GJGN	LpR-b	0.783	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Peripatoides_novaezealandiae	GESH	LpR-a	0.154	frameshift
+Peripatoides_novaezealandiae	GESH	LpR-b	0.167	coverage 0.17
+Eoperipatus_totoro	SRR14561348	LpR-a	0.864	ok
+Eoperipatus_totoro	SRR14561348	LpR-b	0.986	internal stop
+Eoperipatus_sp_LH-2012	SRR14868528	LpR-a	1.000	ok
+Eoperipatus_sp_LH-2012	SRR14868528	LpR-b	0.990	frameshift
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	LpR-a	0.368	coverage 0.37
+Peripatidae_sp_MCZ_IZ_141458	SRR13614444	LpR-b	0.451	coverage 0.45
+Oroperipatus_eisenii	SRR13614446	LpR-a	0.712	ok
+Oroperipatus_eisenii	SRR13614446	LpR-b	0.936	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Peripatus_solorzanoi	SRR13614434	LpR-a	0.435	coverage 0.44
+Peripatus_solorzanoi	SRR13614434	LpR-b	0.394	coverage 0.39
+Ooperipatellus_sp_RF-2019	SRR8627697	LpR-a	0.276	coverage 0.28
+Ooperipatellus_sp_RF-2019	SRR8627697	LpR-b	0.375	coverage 0.37
+Ooperipatus_hispidus	SRR14868530	LpR-a	1.000	ok
+Ooperipatus_hispidus	SRR14868530	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	LpR-a	0.510	ok
+Peripatopsidae_sp_MCZ_IZ_141416	SRR13614441	LpR-b	0.493	coverage 0.49
+Peripatopsis_bolandi	SRR13614438	LpR-a	0.549	ok
+Peripatopsis_bolandi	SRR13614438	LpR-b	0.931	not reciprocal (best hit TRINITY_DN9391_c1_g1)
+Peripatoides_aurorbis	ERR17004631	LpR-a	1.000	ok
+Peripatoides_aurorbis	ERR17004631	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Peripatoides_aurorbis	ERR17004632	LpR-a	1.000	ok
+Peripatoides_aurorbis	ERR17004632	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Macroperipatus_valerioi	SRR13614428	LpR-b	0.435	coverage 0.44
+Macroperipatus_valerioi	SRR13614428	LpR-a	0.312	coverage 0.31
+Epiperipatus_vagans	SRR13614432	LpR-a	1.000	ok
+Epiperipatus_vagans	SRR13614432	LpR-b	0.990	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Epiperipatus_trinidadensis	SRR13614433	LpR-a	0.520	ok
+Epiperipatus_trinidadensis	SRR13614433	LpR-b	0.711	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	LpR-a	1.000	ok
+Peripatidae_sp_Panama_MCZ_IZ_141128	SRR13614442	LpR-b	1.000	ok
+Peripatus_juanensis	SRR13614435	LpR-a	0.577	ok
+Peripatus_juanensis	SRR13614435	LpR-b	0.467	coverage 0.47
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	LpR-a	0.411	coverage 0.41
+Peripatus_sp_MCZ_IZ_46445	SRR13614437	LpR-b	0.841	not reciprocal (best hit TRINITY_DN9391_c1_g1)
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	LpR-a	0.451	coverage 0.45
+Peripatidae_sp_MCZ_IZ_141132	SRR13614443	LpR-b	0.482	coverage 0.48
+Metaperipatus_inae	SRR13614424	LpR-a	1.000	ok
+Metaperipatus_inae	SRR13614424	LpR-b	0.994	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Opisthopatus_highveldi	SRR13614447	LpR-a	0.352	coverage 0.35
+Opisthopatus_highveldi	SRR13614447	LpR-b	0.150	coverage 0.15
+Occiperipatoides_gilesii	SRR13614423	LpR-a	0.667	ok
+Occiperipatoides_gilesii	SRR13614423	LpR-b	0.729	not reciprocal (best hit TRINITY_DN166_c1_g2)
+Euperipatoides_kanangrensis	SRR13614431	LpR-a	0.205	coverage 0.20
+Euperipatoides_kanangrensis	SRR13614431	LpR-b	0.325	coverage 0.33
+Epiperipatus_broadwayi	GCA_028023455.1	LpR-a	1.000	ok
+Epiperipatus_broadwayi	GCA_028023455.1	LpR-b	0.990	ok
+Eoperipatus_sp_LH-2012	SRR14868528	LpR-b	0.624	not reciprocal (best hit TRINITY_DN166_c1_g2)

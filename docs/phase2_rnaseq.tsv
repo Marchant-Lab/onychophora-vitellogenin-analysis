@@ -1,0 +1,23 @@
+run	platform	taxon	family	reproductive_mode	bioproject	note
+SRR14561348	illumina	Eoperipatus totoro	Peripatidae	lecithotrophic viviparous	PRJNA730348	key within-Peripatidae contrast
+SRR14868528	illumina	Eoperipatus sp. LH-2012	Peripatidae	lecithotrophic viviparous	PRJNA157805	library L20
+SRR13614444	illumina	Peripatidae sp. MCZ IZ 141458	Peripatidae	placentotrophic	PRJNA694953	Boyaca, Colombia (Baker et al. 2021)
+SRR13614446	illumina	Oroperipatus eisenii	Peripatidae	placentotrophic	PRJNA694953	early-diverging Neopatida
+SRR13614434	illumina	Peripatus solorzanoi	Peripatidae	placentotrophic	PRJNA694953	
+SRR8627697	illumina	Ooperipatellus sp. RF-2019	Peripatopsidae	oviparous	PRJNA523702	
+SRR14868530	illumina	Ooperipatus hispidus	Peripatopsidae	oviparous	PRJNA157805	library L18
+SRR13614441	illumina	Peripatopsidae sp. MCZ IZ 141416	Peripatopsidae	oviparous (Baker et al. 2021)	PRJNA694953	
+SRR13614438	illumina	Peripatopsis bolandi	Peripatopsidae	viviparous (mode to check)	PRJNA694953	
+ERR17004631	pacbio	Peripatoides aurorbis	Peripatopsidae	viviparous (mode to check)	PRJEB108705	Iso-Seq (Sequel II), reads used as transcripts
+ERR17004632	pacbio	Peripatoides aurorbis	Peripatopsidae	viviparous (mode to check)	PRJEB108705	Iso-Seq (Sequel II), reads used as transcripts
+SRR13614428	illumina	Macroperipatus valerioi	Peripatidae	placentotrophic	PRJNA694953	phase 2b: trunk segment, Baker et al. 2021
+SRR13614432	illumina	Epiperipatus vagans	Peripatidae	placentotrophic	PRJNA694953	phase 2b: trunk segment
+SRR13614433	illumina	Epiperipatus trinidadensis	Peripatidae	placentotrophic	PRJNA694953	phase 2b: trunk segment
+SRR13614442	illumina	Peripatidae sp. Panama MCZ IZ 141128	Peripatidae	placentotrophic	PRJNA694953	phase 2b: trunk segment
+SRR13614435	illumina	Peripatus juanensis	Peripatidae	placentotrophic	PRJNA694953	phase 2b: trunk segment
+SRR13614437	illumina	Peripatus sp. MCZ IZ 46445	Peripatidae	placentotrophic	PRJNA694953	phase 2b: trunk segment
+SRR13614443	illumina	Peripatidae sp. MCZ IZ 141132	Peripatidae	placentotrophic	PRJNA694953	phase 2b: trunk segment
+SRR13614424	illumina	Metaperipatus inae	Peripatopsidae	matrotrophic viviparous (placental stalk; to check)	PRJNA694953	phase 2b: trunk segment
+SRR13614447	illumina	Opisthopatus highveldi	Peripatopsidae	mode to check	PRJNA694953	phase 2b: trunk segment
+SRR13614423	illumina	Occiperipatoides gilesii	Peripatopsidae	mode to check	PRJNA694953	phase 2b: trunk segment
+SRR13614431	illumina	Euperipatoides kanangrensis	Peripatopsidae	mode to check (congener of E. rowelli)	PRJNA694953	phase 2b: trunk segment

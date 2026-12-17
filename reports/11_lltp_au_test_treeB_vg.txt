@@ -1,0 +1,13 @@
+Trees: 1 = ML (PMSF LG+C20); 2 = OnyVg + arthropod Vg; 3 = OnyVg + tardigrade + nematode;
+       4 = OnyVg + arthropod + tardigrade. AU p < 0.05: topology rejected.
+OnyVg	13
+Arth	54
+Tard	4
+Nem	3
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -191670.8888       0   0.759 +  0.803 +      1 +     0.723 +        1 + 
+  2 -191692.1404  21.252  0.0284 - 0.0372 - 0.0468 -     0.028 -   0.0425 - 
+  3 -191675.0424  4.1535  0.0452 +  0.159 +  0.456 +    0.0856 +    0.107 + 
+  4 -191674.6385  3.7497   0.167 +  0.197 +   0.49 +     0.163 +     0.31 + 
+

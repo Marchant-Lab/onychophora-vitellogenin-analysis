@@ -1,0 +1,19 @@
+record	decision	n_edits	edits(op@pos)	context_ok
+Peripatus_sp_MCZ_IZ_46445|SRR13614437|AEPt	accepted	1	delete@217	True
+Euperipatoides_rowelli|GKOH|Hc	accepted	1	delete@1275	True
+Peripatoides_aurorbis|ERR17004631|PH1	rejected	2	delete@799,insert@1277	True,False
+Peripatoides_aurorbis|ERR17004632|PH1	accepted	1	insert@3982	True
+Epiperipatus_broadwayi|GCA_028023455.1|PH1	rejected	5	replace@1861,delete@2073,insert@2416,insert@3030,insert@3415	False,True,True,True,False
+Peripatus_solorzanoi|SRR13614434|PH2	rejected	9	replace@67,replace@343,insert@516,insert@629,delete@1049,delete@1875,insert@2748,insert@4028,insert@4069	False,False,True,False,False,True,True,True,True
+Peripatoides_aurorbis|ERR17004631|PH2	rejected	2	delete@1895,delete@3431	True,False
+Peripatoides_aurorbis|ERR17004632|PH2	accepted	1	delete@4168	True
+Epiperipatus_broadwayi|GCA_028023455.1|PH2	rejected	0		
+Euperipatoides_rowelli|GKOH|PM2	rejected	2	insert@117,insert@344	False,True
+Principapillatus_hitoyensis|GKOL|PM2	accepted	1	insert@174	True
+Principapillatus_hitoyensis|GKOP|PM2	accepted	1	insert@174	True
+Peripatopsidae_sp_MCZ_IZ_141416|SRR13614441|PM2	accepted	1	insert@492	True
+Principapillatus_hitoyensis|GKOP|Vg	rejected	3	delete@1668,replace@1688,replace@1709	True,False,False
+Oroperipatus_eisenii|SRR13614446|Vg	rejected	2	replace@4762,insert@4803	False,False
+Peripatoides_aurorbis|ERR17004631|Vg	rejected	22	insert@180,delete@220,delete@427,insert@517,insert@555,insert@809,delete@1619,delete@1692,delete@1724,insert@1789,insert@1860,insert@2216,insert@2347,delete@2448,insert@2899,insert@3015,insert@3056,insert@3976,insert@4284,insert@4313,insert@4456,insert@4890	False,True,False,False,False,False,False,False,True,False,False,False,True,True,False,True,False,True,True,False,False,False
+Macroperipatus_valerioi|SRR13614428|Vg	rejected	3	delete@252,replace@272,replace@293	True,False,False
+Peripatidae_sp_Panama_MCZ_IZ_141128|SRR13614442|Vg	rejected	3	delete@4758,replace@4775,replace@4796	True,False,False

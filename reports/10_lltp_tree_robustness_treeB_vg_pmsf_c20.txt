@@ -1,0 +1,53 @@
+Rooted on Lophotrochozoa: 5 sequences, clade size 6 (monophyletic if equal)
+
+Onychophora|Euperipatoides_rowelli|GKOI:GKOI01012183.1:75-5127 [Vg-like(CTCK)] 1685 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatoides_aurorbis|ERR17004631:ERR17004631.448267:3509-8488 [Vg-like(CTCK)] 1648 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatoides_aurorbis|ERR17004632:ERR17004632.41136:374-5339 [Vg-like(CTCK)] 1656 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Metaperipatus_inae|SRR13614424:TRINITY_DN33081_c0_g1_i1:46-4588 [LLTP-other] 1514 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Eoperipatus_totoro|SRR14561348:TRINITY_DN5998_c0_g1_i3:48-5088 [Vg-like(CTCK)] 1681 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Eoperipatus_totoro|SRR14561348:TRINITY_DN5998_c0_g1_i1:48-5135 [Vg-like(CTCK)] 1681 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Oroperipatus_eisenii|SRR13614446:TRINITY_DN9147_c0_g3_i5:71-5140 [Vg-like(CTCK)] 1690 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Epiperipatus_broadwayi|GCA_028023455.1:JAQFVV010000021.1:11422842-11729771 [Vg-like(CTCK)] 1677 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN857_c0_g1_i34:320-5234 [Vg-like(CTCK)] 1639 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN857_c0_g1_i29:320-5273 [Vg-like(CTCK)] 1639 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatidae_sp_Andean|DN206_c0_g1 [Vg-like(CTCK)] 1676 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Principapillatus_hitoyensis|GKOO:GKOO01006865.1:347-5375 [Vg-like(CTCK)] 1677 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatidae_sp._Panama_MCZ_IZ_141128|SRR13614442:TRINITY_DN1821_c0_g1_i14:249-5314 [Vg-like(CTCK)] 1689 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 97.4/98: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, Vg-like(CTCK):Tardigrada=1, LLTP-other:Onychophora=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin

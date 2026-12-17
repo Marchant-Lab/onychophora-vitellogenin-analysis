@@ -1,0 +1,21 @@
+target	segment	domain	from	to	mean_pLDDT	TM_1LSH(model/ref)	TM_AF-Q868N5-F1-model_v6(model/ref)
+Ony_Peripatidae_sp_Andean_DN206	N	all	8	997	77.0	0.71515/0.74032	0.77813/0.45518
+Ony_Peripatidae_sp_Andean_DN206	N	Vitellogenin_N	28	312	81.9	
+Ony_Peripatidae_sp_Andean_DN206	N	TPR_Vitellogenin	369	668	87.1	
+Ony_Peripatidae_sp_Andean_DN206	N	Vit_open_b-sht	702	987	65.2	
+Ony_Peripatidae_sp_Andean_DN206	C	all	1287	1676	82.4	0.32748/0.16635	0.53117/0.12999
+Ony_Peripatidae_sp_Andean_DN206	C	VWD	1387	1554	88.9	
+Ony_Peripatidae_sp_Andean_DN206	C	Vg_CTCK	1592	1673	89.6	
+Ony_Epiperipatus_broadwayi_genome	N	all	8	997	78.8	0.73555/0.76131	0.81386/0.47253
+Ony_Epiperipatus_broadwayi_genome	N	Vitellogenin_N	28	312	84.1	
+Ony_Epiperipatus_broadwayi_genome	N	TPR_Vitellogenin	369	668	87.8	
+Ony_Epiperipatus_broadwayi_genome	N	Vit_open_b-sht	702	987	70.4	
+Ony_Epiperipatus_broadwayi_genome	C	all	1287	1677	82.1	0.34591/0.17648	0.52160/0.12638
+Ony_Epiperipatus_broadwayi_genome	C	VWD	1387	1554	90.4	
+Ony_Epiperipatus_broadwayi_genome	C	Vg_CTCK	1592	1673	89.3	
+Tard_Ramazzottius_A0A1D1UL42	N	all	32	1087	72.3	0.65052/0.71253	0.74679/0.46474
+Tard_Ramazzottius_A0A1D1UL42	N	Vitellogenin_N	52	365	74.4	
+Tard_Ramazzottius_A0A1D1UL42	N	TPR_Vitellogenin	417	745	80.7	
+Tard_Ramazzottius_A0A1D1UL42	N	Vit_open_b-sht	777	1077	58.7	
+Tard_Ramazzottius_A0A1D1UL42	C	all	1463	1785	75.3	0.32558/0.13831	0.62576/0.12828
+Tard_Ramazzottius_A0A1D1UL42	C	VWD	1563	1665	88.4	

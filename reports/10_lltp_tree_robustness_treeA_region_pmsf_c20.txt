@@ -1,0 +1,201 @@
+Rooted on MTP: 31 sequences, clade size 33 (monophyletic if equal)
+
+Onychophora|Eoperipatus_totoro|SRR14561348:TRINITY_DN4323_c0_g3_i1:51-2697 [MTP] 883 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Peripatidae_sp_Andean|DN386_c0_g1 [MTP] 883 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN168_c1_g1_i4:71-2720 [MTP] 884 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Principapillatus_hitoyensis|GKOJ:GKOJ01005025.1:1-1801 [MTP] 600 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Principapillatus_hitoyensis|GKOO:GKOO01006051.1:456-3105 [MTP] 884 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Principapillatus_hitoyensis|GKOP:GKOP01026002.1:472-3061 [MTP] 864 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Principapillatus_hitoyensis|GKOK:GKOK01011080.1:147-2796 [MTP] 884 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Peripatidae_sp._Panama_MCZ_IZ_141128|SRR13614442:TRINITY_DN24802_c0_g1_i6:242-2790 [MTP] 850 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Euperipatoides_rowelli|GKOF:GKOF01015626.1:34-2683 [MTP] 884 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Euperipatoides_rowelli|GKOI:GKOI01004800.1:80-2729 [MTP] 884 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Euperipatoides_rowelli|GKOG:GKOG01004377.1:123-2772 [MTP] 884 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Peripatoides_aurorbis|ERR17004631:ERR17004631.708876:218-2868 [MTP] 884 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Peripatoides_aurorbis|ERR17004632:ERR17004632.106437:219-2868 [MTP] 884 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Metaperipatus_inae|SRR13614424:TRINITY_DN3121_c0_g3_i3:98-1919 [LLTP-other] 608 aa
+  first mixed clade: 24 leaves, SH-aLRT/UFBoot 95.1/100: MTP:Onychophora=13, MTP:Hexapoda=4, MTP:Chelicerata=2, MTP:Crustacea=2, LLTP-other:Hexapoda=1, MTP:Myriapoda=1, LLTP-other:Onychophora=1
+  non-onychophoran: Apis_mellifera Microsomal triglyceride transfer protein; Bombyx_mori Vitellogenin domain-containing protein; Daphnia_pulex Vitellogenin domain-containing protein; Drosophila_melanogaster Microsomal triacylglycerol transfer prot; Folsomia_candida Microsomal triglyceride transfer protein; Hyalella_azteca Microsomal triacylglycerol transfer prot; Ixodes_scapularis Vitellogenin domain-containing protein; Parasteatoda_tepidariorum Microsomal triglyceride transfer protein; Strigamia_maritima Vitellogenin domain-containing protein; Tribolium_castaneum Microsomal triglyceride transfer protein
+
+Onychophora|Epiperipatus_broadwayi|GCA_028023455.1:JAQFVV010000021.1:12424420-12606902 [apoLp/apoB-like] 4027 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Peripatidae_sp_Andean|DN566_c0_g2 [apoLp/apoB-like] 4026 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Principapillatus_hitoyensis|GKOO:GKOO01002933.1:27-3426 [apoLp/apoB-like] 1133 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN1982_c0_g1_i10:101-12263 [apoLp/apoB-like] 4025 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN1982_c0_g1_i35:79-12103 [apoLp/apoB-like] 4008 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN1982_c0_g1_i30:101-12176 [apoLp/apoB-like] 4025 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Euperipatoides_rowelli|GKOI:GKOI01002482.1:165-6042 [apoLp/apoB-like] 1958 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Peripatoides_aurorbis|ERR17004631:ERR17004631.1020719:10-6721 [apoLp/apoB-like] 2238 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Metaperipatus_inae|SRR13614424:TRINITY_DN4654_c0_g1_i1:39-12090 [apoLp/apoB-like] 4018 aa
+  first mixed clade: 10 leaves, SH-aLRT/UFBoot 61/96: apoLp/apoB-like:Onychophora=9, LLTP-other:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Uncharacterized protein LOC106814086
+
+Onychophora|Eoperipatus_totoro|SRR14561348:TRINITY_DN14549_c0_g6_i1:154-9997 [LLTP-other] 3282 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Eoperipatus_totoro|SRR14561348:TRINITY_DN14549_c0_g7_i2:0-9843 [LLTP-other] 3282 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Eoperipatus_totoro|SRR14561348:TRINITY_DN14549_c0_g7_i1:0-9843 [LLTP-other] 3282 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Epiperipatus_broadwayi|GCA_028023455.1:JAQFVV010000021.1:10837973-11057223 [apoLp/apoB-like] 3355 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Peripatidae_sp_Andean|DN1190_c0_g1 [apoLp/apoB-like] 3347 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Peripatidae_sp._Panama_MCZ_IZ_141128|SRR13614442:TRINITY_DN229_c0_g1_i11:380-10434 [apoLp/apoB-like] 3352 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Principapillatus_hitoyensis|GKOK:GKOK01000701.1:95-10142 [apoLp/apoB-like] 3350 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Principapillatus_hitoyensis|GKOP:GKOP01006075.1:95-10142 [apoLp/apoB-like] 3350 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Principapillatus_hitoyensis|GKOP:GKOP01006076.1:95-10142 [apoLp/apoB-like] 3350 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN23258_c13_g1_i12:123-10164 [apoLp/apoB-like] 3348 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Euperipatoides_rowelli|GKOI:GKOI01006408.1:168-2502 [LLTP-other] 778 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Peripatoides_aurorbis|ERR17004631:ERR17004631.567626:55-5335 [apoLp/apoB-like] 1761 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Peripatoides_aurorbis|ERR17004632:ERR17004632.126739:43-7012 [apoLp/apoB-like] 2042 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Metaperipatus_inae|SRR13614424:TRINITY_DN1049_c0_g2_i1:536-11042 [LLTP-other] 3366 aa
+  first mixed clade: 15 leaves, SH-aLRT/UFBoot 85.6/75: apoLp/apoB-like:Onychophora=9, LLTP-other:Onychophora=5, apoLp/apoB-like:Priapulida=1
+  non-onychophoran: Priapulus_caudatus Apolipophorins-like
+
+Onychophora|Eoperipatus_totoro|SRR14561348:TRINITY_DN5998_c0_g1_i1:48-5135 [Vg-like(CTCK)] 1681 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Eoperipatus_totoro|SRR14561348:TRINITY_DN5998_c0_g1_i3:48-5088 [Vg-like(CTCK)] 1681 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Epiperipatus_broadwayi|GCA_028023455.1:JAQFVV010000021.1:11422842-11729771 [Vg-like(CTCK)] 1677 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatidae_sp_Andean|DN206_c0_g1 [Vg-like(CTCK)] 1676 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatidae_sp._Panama_MCZ_IZ_141128|SRR13614442:TRINITY_DN1821_c0_g1_i14:249-5314 [Vg-like(CTCK)] 1689 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Principapillatus_hitoyensis|GKOO:GKOO01006865.1:347-5375 [Vg-like(CTCK)] 1677 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN857_c0_g1_i29:320-5273 [Vg-like(CTCK)] 1639 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatidae_sp._MCZ_IZ_141132|SRR13614443:TRINITY_DN857_c0_g1_i34:320-5234 [Vg-like(CTCK)] 1639 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Oroperipatus_eisenii|SRR13614446:TRINITY_DN9147_c0_g3_i5:71-5140 [Vg-like(CTCK)] 1690 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Metaperipatus_inae|SRR13614424:TRINITY_DN33081_c0_g1_i1:46-4588 [LLTP-other] 1514 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Euperipatoides_rowelli|GKOI:GKOI01012183.1:75-5127 [Vg-like(CTCK)] 1685 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatoides_aurorbis|ERR17004631:ERR17004631.448267:3509-8488 [Vg-like(CTCK)] 1648 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin
+
+Onychophora|Peripatoides_aurorbis|ERR17004632:ERR17004632.41136:374-5339 [Vg-like(CTCK)] 1656 aa
+  first mixed clade: 17 leaves, SH-aLRT/UFBoot 95.9/94: Vg-like(CTCK):Onychophora=12, LLTP-other:Tardigrada=3, LLTP-other:Onychophora=1, Vg-like(CTCK):Tardigrada=1
+  non-onychophoran: Hypsibius_exemplaris Vitellogenin-6; Ramazzottius_varieornatus Vitellogenin

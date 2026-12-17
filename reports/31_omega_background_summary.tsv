@@ -1,0 +1,18 @@
+item	value
+BUSCO genes	824
+BUSCO median omega test branches	0.092
+BUSCO median omega reference branches	0.107
+BUSCO genes with omega test < 1	824
+BUSCO median share of test codons with omega < 1	0.986
+Vg codeml M0 omega (all branches)	0.134
+Vg omega test branches	0.163
+Vg omega reference branches	0.209
+Vg omega test percentile in BUSCO	80.6
+Vg share of test codons with omega < 1	0.903
+Vg omega of the largest RELAX class, test branches	0.081
+Hc codeml M0 omega (all branches)	0.152
+Hc omega test branches	0.143
+Hc omega reference branches	0.229
+Hc omega test percentile in BUSCO	73.8
+Hc share of test codons with omega < 1	0.822
+Hc omega of the largest RELAX class, test branches	0.020

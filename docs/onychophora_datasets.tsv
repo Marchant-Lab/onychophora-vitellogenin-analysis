@@ -1,0 +1,20 @@
+dataset	type	taxon	family	reproductive_mode	note
+GCA_028023455.1	genome	Epiperipatus broadwayi	Peripatidae	placentotrophic	Sato et al. 2023 GBE; scaffold N50 5.3 Mb
+GCA_003024985.2	genome	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	fragmented (contig N50 2.4 kb): presence only
+GKOF	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	slime-gland study (Hu 2025 / Poulhazan 2023)
+GKOG	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	isolate ER_AB1
+GKOH	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	isolate ER_AB1
+GKOI	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	isolate ER_AB1
+GJKN	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	female head (Kassel)
+GJKO	tsa	Euperipatoides rowelli	Peripatopsidae	matrotrophic (yolky eggs + uterine secretions)	male head (Kassel)
+GKOJ	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	isolate PH_AB1
+GKOK	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	isolate PH_AB1
+GKOL	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	isolate PH_AB1
+GKOM	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	isolate PH_AB1
+GKON	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	isolate PH_AB1
+GKOO	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	isolate PH_AB1
+GKOP	tsa	Principapillatus hitoyensis	Peripatidae	placentotrophic	slime-gland study
+GJGP	tsa	Eoperipatus sp. LH-2012	Peripatidae	lecithotrophic viviparous	head (Kassel)
+GJGO	tsa	Ooperipatus hispidus	Peripatopsidae	oviparous	head (Kassel)
+GJGN	tsa	Phallocephale tallagandensis	Peripatopsidae	viviparous (mode to check, Baker 2021)	head (Kassel)
+GESH	tsa	Peripatoides novaezealandiae	Peripatopsidae	viviparous (mode to check, Baker 2021)	
