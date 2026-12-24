@@ -67,14 +67,14 @@ The steps whose outputs give each table and figure of the article (the plotting 
 | Fig. 3 | Expression per animal | 05 |
 | Fig. 4 | Species tree, reproductive modes and test designs | 24, 29, 42 |
 | Fig. 5 | RELAX results against the BUSCO background | 29, 31, 42 |
-| Fig. S1 | Histology (images, not computed) | - |
-| Fig. S2 | LDLR-family tree | 44, 45 |
+| Fig. S2 | Histology (images, not computed) | - |
+| Fig. S1 | LDLR-family tree | 44, 45 |
 | Table S1 | Public libraries re-assembled | 20-29, 40, 42 |
-| Table S2 | RELAX power simulations | 34 |
-| Table S3 | Reproductive modes (`docs/reproductive_modes.tsv`) | - |
+| Table S5 | RELAX power simulations | 34 |
+| Table S2 | Reproductive modes (`docs/reproductive_modes.tsv`) | - |
 | Table S4 | LDLR-family genes and selection on the receptor paralogs | 44, 46, 47 |
-| Table S5 | Gene-length sensitivity | 43 |
-| Table S6 | RELAX stability across optimizations and models | 48 |
+| Table S6 | Gene-length sensitivity | 43 |
+| Table S3 | RELAX stability across optimizations and models | 48 |
 | Data S1 | Alignments, trees, selection outputs, sequences, structures | `Data_S1.tar.gz` (this repository) |
 
 ## Licence

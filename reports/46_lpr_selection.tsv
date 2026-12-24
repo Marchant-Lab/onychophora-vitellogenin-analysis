@@ -1,5 +1,5 @@
-gene	design	taxa	test_taxa	reference_taxa	codons	RELAX_k	RELAX_p	k_pctl_BUSCO	BUSTED_test_p	aBSREL_test_branches	BUSTED_whole_tree_p
-LpR-a	main	18	8	8	884	0.275	7.17e-05	4.85	0.5	none	0.5
-LpR-a	reduced_yolk	18	10	8	884	0.982	0.726	45.5	0.5	Peripatopsis_bolandi	0.5
-LpR-b	main	5	5	0	785	NA	NA	NA	0.00195	Epiperipatus_trinidadensis	0.000827
-LpR-b	reduced_yolk	5	5	0	785	NA	NA	NA	0.00287	Epiperipatus_trinidadensis	0.000827
+gene	design	taxa	test_taxa	reference_taxa	codons	RELAX_k	RELAX_p	k_pctl_BUSCO	BUSTED_test_p	aBSREL_test_branches	BUSTED_whole_tree_p	dNdS_test	dNdS_reference
+LpR-a	main	18	8	8	884	0.275	7.17e-05	4.85	0.5	none	0.5	0.169	0.211
+LpR-a	reduced_yolk	18	10	8	884	0.982	0.726	45.5	0.5	Peripatopsis_bolandi	0.5	0.197	0.214
+LpR-b	main	5	5	0	785	NA	NA	NA	0.00195	Epiperipatus_trinidadensis	0.000827	NA	NA
+LpR-b	reduced_yolk	5	5	0	785	NA	NA	NA	0.00287	Epiperipatus_trinidadensis	0.000827	NA	NA
